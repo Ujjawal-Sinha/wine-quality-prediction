@@ -1,4 +1,4 @@
-# Wine Quality Prediction
+# Wine Quality Prediction - APR Assignment
 
 ## Ujjawal Sinha
 
